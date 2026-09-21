@@ -9,8 +9,8 @@ const Footer = () => {
         <div className="footer-section">
           <h3 style={{lineHeight:'3vh'}}>HeartBeat Pvt. Limited</h3>
           <p><b>Chandigarh University, Mohali -140413</b></p>
-          <p><b>Email:</b> ankitdhuriya281@gmail.com</p>
-          <p><b>Phone:</b> +91 7802078116</p>
+          <p><b>Email:</b> amt312002@gmail.com.com</p>
+          <p><b>Phone:</b> +91 7985345837</p>
         </div>
         <div className="footer-section">
           <h3 style={{lineHeight:'3vh'}}>Country of Origin</h3>
@@ -20,13 +20,13 @@ const Footer = () => {
         <div className="footer-section">
           <h3 style={{lineHeight:'5vh'}}>Follow Us</h3>
           <div className="social-media-links" style={{width:'15vw'}}>
-            <a href="https://www.linkedin.com/in/dhuriya-ankit-subhash-51b6a618b/" target="_blank" rel="linkedin">
+            <a href="https://www.linkedin.com/in/anoop--kumar/" target="_blank" rel="linkedin">
               <BsLinkedin/>
             </a>
-            <a href="https://x.com/ankitdhuriya281" target="_blank" rel="twitter">
+            <a href="https://www.twitter.com" target="_blank" rel="twitter">
               <BsTwitterX/>
             </a>
-            <a href="https://www.facebook.com/ankit.dhuriya.125" target="_blank" rel="facebook">
+            <a href="https://www.facebook.com" target="_blank" rel="facebook">
               <BsFacebook/>
             </a>
           </div>

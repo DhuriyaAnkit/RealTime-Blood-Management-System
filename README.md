@@ -1,2 +1,2 @@
 # RealTime-Blood-Management-System
-RealTime Blood Management System
+ This is the personal repository
